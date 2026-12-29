@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:06.420 --> 00:00:11.720
+As erosion continues, the machine controls advance the electrode through the work,
+
+00:00:11.720 --> 00:00:18.160
+always maintaining a constant gap distance between it and the workpiece.
+
+00:00:18.160 --> 00:00:25.160
+To understand how EDM removes metal, let's examine a single spark in the erosion process.
+
+00:00:25.160 --> 00:00:29.660
+As a pulse of DC electricity reaches the electrode and part,
+
+00:00:29.660 --> 00:00:33.160
+an intense electrical field develops in the gap.
+
+00:00:33.160 --> 00:00:38.660
+Microscopic contaminants suspended in the dielectric fluid are attracted by the field
+
+00:00:38.660 --> 00:00:42.660
+and concentrate at the field's strongest point.
+
+00:00:42.660 --> 00:00:48.160
+These contaminants build a high-conductivity bridge across the gap.
+
+00:00:48.160 --> 00:00:54.160
+As the field's voltage increases, this material in the conductive bridge heats up.
+
+00:00:54.160 --> 00:01:00.160
+Some pieces ionize to form a spark channel between the electrode and the workpiece.
+
+00:01:00.160 --> 00:01:07.660
+At this point, both the temperature and pressure in the channel rapidly increase, generating a spark.
+
+00:01:07.660 --> 00:01:16.160
+A small amount of material melts and vaporizes from the electrode and workpiece at the points of spark contact.
+
+00:01:16.160 --> 00:01:24.160
+A bubble composed of the gaseous byproducts of vaporization rapidly expands outward from the spark channel.
+
+00:01:24.160 --> 00:01:30.660
+Once the pulse ends, the spark and heating action stop, collapsing the spark channel.
+
+00:01:30.660 --> 00:01:37.160
+Dielectric fluid rushes into the gap, flushing molten material from both surfaces.
+
+00:01:37.160 --> 00:01:44.160
+This EDM residue consists of small solidified balls of material and gas bubbles.

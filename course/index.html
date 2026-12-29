@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fundamentals of Modern Manufacturing — Localized Course &amp; Audiobooks</title>
-<meta name="description" content="Bilingual course player (VI dub, EN original, toggleable EN/VI subtitles), translated Vietnamese PDFs, and EN/VI audiobooks for Fundamentals of Modern Manufacturing.">
+<meta name="description" content="Watch 11 localized episodes with Vietnamese voiceover (default) or original English audio, toggleable EN/VI subtitles, scrolling transcript, plus 2 translated PDFs &amp;amp; EN/VI audiobooks.">
 <link rel="canonical" href="https://machine-ctm.github.io/course/">
 <link rel="alternate" hreflang="en" href="https://machine-ctm.github.io/course/">
 <link rel="alternate" hreflang="vi" href="https://machine-ctm.github.io/vi/course/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Chế tạo máy / Machine Building">
 <meta property="og:title" content="Fundamentals of Modern Manufacturing — Localized Course &amp; Audiobooks">
-<meta property="og:description" content="Localized video course (VI dub + EN/VI subtitles), translated Vietnamese PDFs, and EN/VI audiobooks.">
+<meta property="og:description" content="Watch 11 localized episodes with Vietnamese voiceover (default) or original English audio, toggleable EN/VI subtitles, scrolling transcript, plus 2 translated PDFs &amp;amp; EN/VI audiobooks.">
 <meta property="og:url" content="https://machine-ctm.github.io/course/">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#ffffff">
@@ -27,9 +27,13 @@
   .t-row:hover{background:rgba(194,84,11,.08)}
   .t-row.now{background:rgba(194,84,11,.15);font-weight:600}
   .t-time{font-family:var(--mono,monospace);font-size:11.5px;color:var(--muted);min-width:48px}
+  .ep-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-top:16px}
+  .ep-btn{display:flex;gap:10px;align-items:center;text-align:left;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer;color:inherit}
+  .ep-btn.active{border-color:var(--accent);background:var(--bg2)}
+  .ep-btn img{width:48px;height:48px;border-radius:6px;object-fit:cover}
+  .ep-btn small{display:block;color:var(--muted);font-size:11.5px}
   .cover-sm{width:96px;height:96px;border-radius:10px;object-fit:cover;border:1px solid var(--line)}
   .badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;background:var(--bg2);border:1px solid var(--line);margin-right:6px}
-  @media (max-width:700px){details.m-filter{margin-bottom:14px}}
 </style>
 </head>
 <body>
@@ -54,27 +58,27 @@
   <section class="hero">
     <div class="wrap hero-in">
       <div>
-        <span class="kicker"><span class="dot"></span>Localized Series · Pilot (1 / 44 Videos · 1 / 3 Books)</span>
+        <span class="kicker"><span class="dot"></span>Localized Series · 11 / 44 Videos · 2 / 3 Books</span>
         <h1>Fundamentals of Modern Manufacturing<span class="thin">Vietnamese Dubs, EN/VI Subtitles &amp; Audiobooks</span></h1>
-        <p class="lede">Watch with Vietnamese voiceover (default) or original English audio, toggleable EN/VI subtitles, scrolling transcript, plus translated PDFs and EN/VI audiobooks.</p>
+        <p class="lede">Watch 11 localized episodes with Vietnamese voiceover (default) or original English audio, toggleable EN/VI subtitles, scrolling transcript, plus 2 translated PDFs &amp; EN/VI audiobooks.</p>
         <div class="hero-cta">
-          <a class="btn btn-p" href="#episodes">Watch Episode 01 →</a>
-          <a class="btn btn-s" href="#books">Books &amp; Audiobooks</a>
-          <a class="btn btn-s" href="../feed.xml">EN RSS Feed</a>
-          <a class="btn btn-s" href="../vi/feed.xml">VI RSS Feed</a>
+          <a class="btn btn-p" href="#episodes">Watch 11 Episodes →</a>
+          <a class="btn btn-s" href="#books">Books &amp; Audiobooks (2/3)</a>
+          <a class="btn btn-s" href="../vi/feed.xml">RSS (VI)</a>
+          <a class="btn btn-s" href="../feed.xml">RSS (EN)</a>
         </div>
       </div>
       <div class="figure">
-        <img src="../assets/covers/mfg-series-cover.png" alt="Fundamentals of Modern Manufacturing cover" style="width:220px;height:220px;border-radius:14px;object-fit:cover;border:1px solid var(--line)">
-        <div class="figcap">Pilot Live: 1/44 Videos · 1/3 Books</div>
+        <img src="../assets/covers/mfg-series-cover.png" alt="Series Cover" style="width:220px;height:220px;border-radius:14px;object-fit:cover;border:1px solid var(--line)">
+        <div class="figcap">11 / 44 Videos · 2 / 3 Books</div>
       </div>
     </div>
   </section>
 
   <section class="sec" id="episodes">
     <div class="wrap">
-      <details class="m-filter" open>
-        <summary style="cursor:pointer;font-weight:600;margin-bottom:10px">Filter &amp; Playback Options</summary>
+      <details class="m-filter">
+        <summary style="cursor:pointer;font-weight:600;margin-bottom:10px">Filters &amp; Playback Options</summary>
         <div class="controls">
           <label><input type="checkbox" id="contPlay" checked> Continuous play</label>
           <span class="badge">VI Dub Default</span>
@@ -84,20 +88,16 @@
 
       <div class="card">
         <div style="display:flex;gap:14px;align-items:center;margin-bottom:14px;flex-wrap:wrap">
-          <img class="cover-sm" src="../assets/covers/mfg-brazing-soldering-cover.png" alt="Episode 01 cover">
+          <img class="cover-sm" id="ep-cover" src="../assets/covers/mfg-brazing-soldering-cover.png" alt="Episode Cover">
           <div>
-            <span class="n">EPISODE 01 · 02:37</span>
-            <h2 style="margin:2px 0">Brazing &amp; Soldering <span class="dim" style="font-weight:400">/ Hàn vảy cứng và Hàn thiếc</span></h2>
-            <p class="dim" style="margin:0">Brazing fluxes, filler metals, capillary joint clearances, and common brazing methods.</p>
+            <span class="n" id="ep-num">EPISODE 01 · 02:37</span>
+            <h2 style="margin:2px 0" id="ep-title">...</h2>
+            <p class="dim" style="margin:0" id="ep-sub">...</p>
           </div>
         </div>
 
         <div class="cplayer">
-          <video id="vid" controls preload="metadata" playsinline poster="../assets/covers/mfg-brazing-soldering-cover.png">
-            <source id="vsrc" src="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-vi.mp4" type="video/mp4">
-            <track id="trk-vi" kind="subtitles" srclang="vi" label="Tiếng Việt" src="../assets/subs/mfg-brazing-soldering.vi.vtt" default>
-            <track id="trk-en" kind="subtitles" srclang="en" label="English" src="../assets/subs/mfg-brazing-soldering.en.vtt">
-          </video>
+          <video id="vid" controls preload="metadata" playsinline></video>
         </div>
 
         <div class="controls">
@@ -106,43 +106,58 @@
           <button class="btn btn-s active" id="sub-vi" type="button">Subs: VI</button>
           <button class="btn btn-s" id="sub-en" type="button">Subs: EN</button>
           <button class="btn btn-s" id="sub-off" type="button">Subs: Off</button>
-          <a class="btn btn-s" href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-vi.mp3" target="_blank" rel="noopener">MP3 (VI)</a>
+          <a class="btn btn-s" id="btn-mp3" href="#" target="_blank" rel="noopener">MP3 (VI)</a>
         </div>
 
         <div class="transcript" id="transcript" aria-live="polite"></div>
+
+        <div class="ep-list" id="ep-list"><button type="button" class="ep-btn active" data-idx="0"><img src="../assets/covers/mfg-brazing-soldering-cover.png" alt="Ep 01"><span><strong>01. Brazing &amp; Soldering</strong><small>02:37 · VI Dub + EN/VI Subs</small></span></button>
+<button type="button" class="ep-btn" data-idx="1"><img src="../assets/covers/mfg-casting-cover.png" alt="Ep 02"><span><strong>02. Casting</strong><small>01:34 · VI Dub + EN/VI Subs</small></span></button>
+<button type="button" class="ep-btn" data-idx="2"><img src="../assets/covers/mfg-composite-materials-and-manufacturing-cover.png" alt="Ep 03"><span><strong>03. Composite Materials and Manufacturing</strong><small>01:10 · VI Dub + EN/VI Subs</small></span></button>
+<button type="button" class="ep-btn" data-idx="3"><img src="../assets/covers/mfg-computer-numerical-control-cover.png" alt="Ep 04"><span><strong>04. Computer Numerical Control</strong><small>02:16 · VI Dub + EN/VI Subs</small></span></button>
+<button type="button" class="ep-btn" data-idx="4"><img src="../assets/covers/mfg-cutting-tool-geometries-cover.png" alt="Ep 05"><span><strong>05. Cutting Tool Geometries</strong><small>01:46 · VI Dub + EN/VI Subs</small></span></button>
+<button type="button" class="ep-btn" data-idx="5"><img src="../assets/covers/mfg-cutting-tool-materials-cover.png" alt="Ep 06"><span><strong>06. Cutting Tool Materials</strong><small>01:25 · VI Dub + EN/VI Subs</small></span></button>
+<button type="button" class="ep-btn" data-idx="6"><img src="../assets/covers/mfg-deburring-processes-cover.png" alt="Ep 07"><span><strong>07. Deburring Processes</strong><small>02:11 · VI Dub + EN/VI Subs</small></span></button>
+<button type="button" class="ep-btn" data-idx="7"><img src="../assets/covers/mfg-die-casting-cover.png" alt="Ep 08"><span><strong>08. Die Casting</strong><small>02:01 · VI Dub + EN/VI Subs</small></span></button>
+<button type="button" class="ep-btn" data-idx="8"><img src="../assets/covers/mfg-electrical-discharge-machining-cover.png" alt="Ep 09"><span><strong>09. Electrical Discharge Machining</strong><small>01:50 · VI Dub + EN/VI Subs</small></span></button>
+<button type="button" class="ep-btn" data-idx="9"><img src="../assets/covers/mfg-extrusion-processes-cover.png" alt="Ep 10"><span><strong>10. Extrusion Processes</strong><small>02:16 · VI Dub + EN/VI Subs</small></span></button>
+<button type="button" class="ep-btn" data-idx="10"><img src="../assets/covers/mfg-fastening-assembly-cover.png" alt="Ep 11"><span><strong>11. Fastening &amp; Assembly</strong><small>01:29 · VI Dub + EN/VI Subs</small></span></button></div>
       </div>
     </div>
   </section>
 
   <section class="sec alt" id="books">
     <div class="wrap">
-      <h2>Books &amp; EN/VI Audiobooks <span class="dim" style="font-size:.65em">(1 / 3 Live · 2 Queued)</span></h2>
+      <h2>Books &amp; EN/VI Audiobooks (2 / 3)</h2>
       <div class="grid c2">
         <div class="card">
           <div style="display:flex;gap:14px;align-items:center;margin-bottom:10px">
-            <img class="cover-sm" src="../assets/covers/mfg-fmp-book-en-cover.png" alt="English Audiobook Cover">
-            <div>
-              <span class="n">ENGLISH AUDIOBOOK · 02:42</span>
-              <h3>Fundamental Manufacturing Processes Playlist</h3>
-            </div>
+            <img class="cover-sm" src="../assets/covers/mfg-fmp-book-vi-cover.png" alt="Book 01 VI">
+            <div><span class="n">BOOK 01 · VI 03:01 · EN 02:42</span><h3>Fundamental Manufacturing Processes Playlist</h3></div>
           </div>
+          <p class="dim" style="margin-bottom:6px">VI Audiobook:</p>
+          <audio controls preload="none" style="width:100%;margin-bottom:8px" src="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fundamental-manufacturing-processes-vi.mp3"></audio>
+          <p class="dim" style="margin-bottom:6px">EN Audiobook:</p>
           <audio controls preload="none" style="width:100%;margin-bottom:10px" src="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fundamental-manufacturing-processes-en.mp3"></audio>
           <div class="hero-cta">
-            <a class="btn btn-s" href="../media/read.html?file=mfg-fundamental-manufacturing-processes.pdf&amp;title=Fundamental%20Manufacturing%20Processes">Read EN PDF</a>
+            <a class="btn btn-p" href="../vi/books/danh-sach-phat-quy-trinh-che-tao-co-ban.html">Read VI Edition →</a>
+            <a class="btn btn-s" href="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fundamental-manufacturing-processes-vi.pdf" target="_blank" rel="noopener">VI PDF</a>
+            <a class="btn btn-s" href="../media/read.html?file=mfg-fundamental-manufacturing-processes.pdf&amp;title=Fundamental%20Manufacturing%20Processes">EN PDF</a>
           </div>
         </div>
         <div class="card">
           <div style="display:flex;gap:14px;align-items:center;margin-bottom:10px">
-            <img class="cover-sm" src="../assets/covers/mfg-fmp-book-vi-cover.png" alt="Vietnamese Audiobook Cover">
-            <div>
-              <span class="n">VIETNAMESE AUDIOBOOK · 03:01</span>
-              <h3>Danh sách Phát Quy trình Chế tạo Cơ bản</h3>
-            </div>
+            <img class="cover-sm" src="../assets/covers/mfg-fmp-mini-catalog-vi-cover.png" alt="Book 02 VI">
+            <div><span class="n">BOOK 02 · VI 18:55 · EN 23:04</span><h3>FMP Video Series Mini Catalog</h3></div>
           </div>
-          <audio controls preload="none" style="width:100%;margin-bottom:10px" src="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fundamental-manufacturing-processes-vi.mp3"></audio>
+          <p class="dim" style="margin-bottom:6px">VI Audiobook:</p>
+          <audio controls preload="none" style="width:100%;margin-bottom:8px" src="https://archive.org/download/machine-ctm-mfg-fmp-mini-catalog/mfg-fmp-mini-catalog-vi.mp3"></audio>
+          <p class="dim" style="margin-bottom:6px">EN Audiobook:</p>
+          <audio controls preload="none" style="width:100%;margin-bottom:10px" src="https://archive.org/download/machine-ctm-mfg-fmp-mini-catalog/mfg-fmp-mini-catalog-en.mp3"></audio>
           <div class="hero-cta">
-            <a class="btn btn-p" href="../vi/books/danh-sach-phat-quy-trinh-che-tao-co-ban.html">Read VI Edition →</a>
-            <a class="btn btn-s" href="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fundamental-manufacturing-processes-vi.pdf" target="_blank" rel="noopener">VI PDF</a>
+            <a class="btn btn-p" href="../vi/books/danh-muc-chuoi-video-fmp.html">Read VI Edition →</a>
+            <a class="btn btn-s" href="https://archive.org/download/machine-ctm-mfg-fmp-mini-catalog/mfg-fmp-mini-catalog-vi.pdf" target="_blank" rel="noopener">VI PDF</a>
+            <a class="btn btn-s" href="../media/read.html?file=mfg-fmp-mini-catalog.pdf&amp;title=FMP%20Mini%20Catalog">EN PDF</a>
           </div>
         </div>
       </div>
@@ -152,78 +167,84 @@
 
 <script>
 (function(){
+  var EPS = [{"ep": 1, "slug": "mfg-brazing-soldering", "title": "Brazing & Soldering", "sub_title": "Hàn vảy cứng và Hàn thiếc", "dur": "02:37", "vi_mp4": "https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-vi.mp4", "en_mp4": "https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering.mp4", "vi_mp3": "https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-vi.mp3", "vi_vtt": "../assets/subs/mfg-brazing-soldering.vi.vtt", "en_vtt": "../assets/subs/mfg-brazing-soldering.en.vtt", "cover": "../assets/covers/mfg-brazing-soldering-cover.png"}, {"ep": 2, "slug": "mfg-casting", "title": "Casting", "sub_title": "Đúc kim loại", "dur": "01:34", "vi_mp4": "https://archive.org/download/machine-ctm-mfg-casting/mfg-casting-vi.mp4", "en_mp4": "https://archive.org/download/machine-ctm-mfg-casting/mfg-casting.mp4", "vi_mp3": "https://archive.org/download/machine-ctm-mfg-casting/mfg-casting-vi.mp3", "vi_vtt": "../assets/subs/mfg-casting.vi.vtt", "en_vtt": "../assets/subs/mfg-casting.en.vtt", "cover": "../assets/covers/mfg-casting-cover.png"}, {"ep": 3, "slug": "mfg-composite-materials-and-manufacturing", "title": "Composite Materials and Manufacturing", "sub_title": "Vật liệu Composite và Chế tạo", "dur": "01:10", "vi_mp4": "https://archive.org/download/machine-ctm-mfg-composite-materials-and-manufacturing/mfg-composite-materials-and-manufacturing-vi.mp4", "en_mp4": "https://archive.org/download/machine-ctm-mfg-composite-materials-and-manufacturing/mfg-composite-materials-and-manufacturing.mp4", "vi_mp3": "https://archive.org/download/machine-ctm-mfg-composite-materials-and-manufacturing/mfg-composite-materials-and-manufacturing-vi.mp3", "vi_vtt": "../assets/subs/mfg-composite-materials-and-manufacturing.vi.vtt", "en_vtt": "../assets/subs/mfg-composite-materials-and-manufacturing.en.vtt", "cover": "../assets/covers/mfg-composite-materials-and-manufacturing-cover.png"}, {"ep": 4, "slug": "mfg-computer-numerical-control", "title": "Computer Numerical Control", "sub_title": "Điều khiển Số bằng Máy tính (CNC)", "dur": "02:16", "vi_mp4": "https://archive.org/download/machine-ctm-mfg-computer-numerical-control/mfg-computer-numerical-control-vi.mp4", "en_mp4": "https://archive.org/download/machine-ctm-mfg-computer-numerical-control/mfg-computer-numerical-control.mp4", "vi_mp3": "https://archive.org/download/machine-ctm-mfg-computer-numerical-control/mfg-computer-numerical-control-vi.mp3", "vi_vtt": "../assets/subs/mfg-computer-numerical-control.vi.vtt", "en_vtt": "../assets/subs/mfg-computer-numerical-control.en.vtt", "cover": "../assets/covers/mfg-computer-numerical-control-cover.png"}, {"ep": 5, "slug": "mfg-cutting-tool-geometries", "title": "Cutting Tool Geometries", "sub_title": "Hình học Dụng cụ Cắt", "dur": "01:46", "vi_mp4": "https://archive.org/download/machine-ctm-mfg-cutting-tool-geometries/mfg-cutting-tool-geometries-vi.mp4", "en_mp4": "https://archive.org/download/machine-ctm-mfg-cutting-tool-geometries/mfg-cutting-tool-geometries.mp4", "vi_mp3": "https://archive.org/download/machine-ctm-mfg-cutting-tool-geometries/mfg-cutting-tool-geometries-vi.mp3", "vi_vtt": "../assets/subs/mfg-cutting-tool-geometries.vi.vtt", "en_vtt": "../assets/subs/mfg-cutting-tool-geometries.en.vtt", "cover": "../assets/covers/mfg-cutting-tool-geometries-cover.png"}, {"ep": 6, "slug": "mfg-cutting-tool-materials", "title": "Cutting Tool Materials", "sub_title": "Vật liệu Dụng cụ Cắt", "dur": "01:25", "vi_mp4": "https://archive.org/download/machine-ctm-mfg-cutting-tool-materials/mfg-cutting-tool-materials-vi.mp4", "en_mp4": "https://archive.org/download/machine-ctm-mfg-cutting-tool-materials/mfg-cutting-tool-materials.mp4", "vi_mp3": "https://archive.org/download/machine-ctm-mfg-cutting-tool-materials/mfg-cutting-tool-materials-vi.mp3", "vi_vtt": "../assets/subs/mfg-cutting-tool-materials.vi.vtt", "en_vtt": "../assets/subs/mfg-cutting-tool-materials.en.vtt", "cover": "../assets/covers/mfg-cutting-tool-materials-cover.png"}, {"ep": 7, "slug": "mfg-deburring-processes", "title": "Deburring Processes", "sub_title": "Quy trình Làm sạch Bavia", "dur": "02:11", "vi_mp4": "https://archive.org/download/machine-ctm-mfg-deburring-processes/mfg-deburring-processes-vi.mp4", "en_mp4": "https://archive.org/download/machine-ctm-mfg-deburring-processes/mfg-deburring-processes.mp4", "vi_mp3": "https://archive.org/download/machine-ctm-mfg-deburring-processes/mfg-deburring-processes-vi.mp3", "vi_vtt": "../assets/subs/mfg-deburring-processes.vi.vtt", "en_vtt": "../assets/subs/mfg-deburring-processes.en.vtt", "cover": "../assets/covers/mfg-deburring-processes-cover.png"}, {"ep": 8, "slug": "mfg-die-casting", "title": "Die Casting", "sub_title": "Đúc Áp lực", "dur": "02:01", "vi_mp4": "https://archive.org/download/machine-ctm-mfg-die-casting/mfg-die-casting-vi.mp4", "en_mp4": "https://archive.org/download/machine-ctm-mfg-die-casting/mfg-die-casting.mp4", "vi_mp3": "https://archive.org/download/machine-ctm-mfg-die-casting/mfg-die-casting-vi.mp3", "vi_vtt": "../assets/subs/mfg-die-casting.vi.vtt", "en_vtt": "../assets/subs/mfg-die-casting.en.vtt", "cover": "../assets/covers/mfg-die-casting-cover.png"}, {"ep": 9, "slug": "mfg-electrical-discharge-machining", "title": "Electrical Discharge Machining", "sub_title": "Gia công Tia lửa Điện (EDM)", "dur": "01:50", "vi_mp4": "https://archive.org/download/machine-ctm-mfg-electrical-discharge-machining/mfg-electrical-discharge-machining-vi.mp4", "en_mp4": "https://archive.org/download/machine-ctm-mfg-electrical-discharge-machining/mfg-electrical-discharge-machining.mp4", "vi_mp3": "https://archive.org/download/machine-ctm-mfg-electrical-discharge-machining/mfg-electrical-discharge-machining-vi.mp3", "vi_vtt": "../assets/subs/mfg-electrical-discharge-machining.vi.vtt", "en_vtt": "../assets/subs/mfg-electrical-discharge-machining.en.vtt", "cover": "../assets/covers/mfg-electrical-discharge-machining-cover.png"}, {"ep": 10, "slug": "mfg-extrusion-processes", "title": "Extrusion Processes", "sub_title": "Quy trình Ép đùn", "dur": "02:16", "vi_mp4": "https://archive.org/download/machine-ctm-mfg-extrusion-processes/mfg-extrusion-processes-vi.mp4", "en_mp4": "https://archive.org/download/machine-ctm-mfg-extrusion-processes/mfg-extrusion-processes.mp4", "vi_mp3": "https://archive.org/download/machine-ctm-mfg-extrusion-processes/mfg-extrusion-processes-vi.mp3", "vi_vtt": "../assets/subs/mfg-extrusion-processes.vi.vtt", "en_vtt": "../assets/subs/mfg-extrusion-processes.en.vtt", "cover": "../assets/covers/mfg-extrusion-processes-cover.png"}, {"ep": 11, "slug": "mfg-fastening-assembly", "title": "Fastening & Assembly", "sub_title": "Ghép nối và Lắp ráp", "dur": "01:29", "vi_mp4": "https://archive.org/download/machine-ctm-mfg-fastening-assembly/mfg-fastening-assembly-vi.mp4", "en_mp4": "https://archive.org/download/machine-ctm-mfg-fastening-assembly/mfg-fastening-assembly.mp4", "vi_mp3": "https://archive.org/download/machine-ctm-mfg-fastening-assembly/mfg-fastening-assembly-vi.mp3", "vi_vtt": "../assets/subs/mfg-fastening-assembly.vi.vtt", "en_vtt": "../assets/subs/mfg-fastening-assembly.en.vtt", "cover": "../assets/covers/mfg-fastening-assembly-cover.png"}];
+  var curIdx = 0, audioMode = 'vi', subMode = 'vi', cues = [];
   var vid = document.getElementById('vid');
-  var srcEl = document.getElementById('vsrc');
-  var VI_URL = 'https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-vi.mp4';
-  var EN_URL = 'https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering.mp4';
-  var btnVi = document.getElementById('btn-vi-dub');
-  var btnEn = document.getElementById('btn-en-aud');
-
-  function switchAudio(url, activeBtn, otherBtn) {
-    var t = vid.currentTime || 0;
-    var playing = !vid.paused;
-    srcEl.src = url;
-    vid.load();
-    vid.addEventListener('loadedmetadata', function onMeta(){
-      vid.removeEventListener('loadedmetadata', onMeta);
-      vid.currentTime = t;
-      if (playing) vid.play();
-    });
-    activeBtn.classList.add('active');
-    otherBtn.classList.remove('active');
-  }
-  btnVi.onclick = function(){ switchAudio(VI_URL, btnVi, btnEn); };
-  btnEn.onclick = function(){ switchAudio(EN_URL, btnEn, btnVi); };
-
+  var btnVi = document.getElementById('btn-vi-dub'), btnEn = document.getElementById('btn-en-aud');
   var subBtns = {vi: document.getElementById('sub-vi'), en: document.getElementById('sub-en'), off: document.getElementById('sub-off')};
-  function setSub(mode) {
-    for (var i = 0; i < vid.textTracks.length; i++) {
-      var tr = vid.textTracks[i];
-      tr.mode = (tr.language === mode) ? 'showing' : 'disabled';
-    }
-    Object.keys(subBtns).forEach(function(k){ subBtns[k].classList.toggle('active', k === mode); });
-    loadTranscript(mode === 'en' ? '../assets/subs/mfg-brazing-soldering.en.vtt' : '../assets/subs/mfg-brazing-soldering.vi.vtt');
-  }
-  subBtns.vi.onclick = function(){ setSub('vi'); };
-  subBtns.en.onclick = function(){ setSub('en'); };
-  subBtns.off.onclick = function(){ setSub('off'); };
 
-  var cues = [];
-  function parseTime(s){
-    var p = s.split(':');
-    return (+p[0])*3600 + (+p[1])*60 + parseFloat(p[2]);
+  function loadEpisode(idx, autoplay) {
+    curIdx = idx;
+    var e = EPS[idx];
+    document.getElementById('ep-cover').src = e.cover;
+    document.getElementById('ep-num').textContent = 'EPISODE ' + String(e.ep).padStart(2,'0') + ' · ' + e.dur;
+    document.getElementById('ep-title').textContent = e.title;
+    document.getElementById('ep-sub').textContent = e.sub_title;
+    document.getElementById('btn-mp3').href = e.vi_mp3;
+    document.querySelectorAll('.ep-btn').forEach(function(b,i){ b.classList.toggle('active', i===idx); });
+
+    vid.innerHTML = '';
+    var s = document.createElement('source');
+    s.src = (audioMode === 'vi') ? e.vi_mp4 : e.en_mp4;
+    s.type = 'video/mp4';
+    vid.appendChild(s);
+
+    var tv = document.createElement('track');
+    tv.kind='subtitles'; tv.srclang='vi'; tv.label='Tiếng Việt'; tv.src=e.vi_vtt;
+    var te = document.createElement('track');
+    te.kind='subtitles'; te.srclang='en'; te.label='English'; te.src=e.en_vtt;
+    vid.appendChild(tv); vid.appendChild(te);
+    vid.poster = e.cover;
+    vid.load();
+    applySub();
+    if (autoplay) vid.play();
   }
+
+  function applySub() {
+    for (var i = 0; i < vid.textTracks.length; i++) {
+      vid.textTracks[i].mode = (vid.textTracks[i].language === subMode) ? 'showing' : 'disabled';
+    }
+    Object.keys(subBtns).forEach(function(k){ subBtns[k].classList.toggle('active', k === subMode); });
+    var e = EPS[curIdx];
+    loadTranscript(subMode === 'en' ? e.en_vtt : e.vi_vtt);
+  }
+
+  function parseTime(s){ var p=s.split(':'); return (+p[0])*3600+(+p[1])*60+parseFloat(p[2]); }
   function loadTranscript(url){
     fetch(url).then(function(r){return r.text();}).then(function(txt){
       cues = [];
-      var blocks = txt.trim().split(/\r?\n\r?\n/);
       var box = document.getElementById('transcript');
       box.innerHTML = '';
-      blocks.forEach(function(b){
+      txt.trim().split(/\r?\n\r?\n/).forEach(function(b){
         var lines = b.split(/\r?\n/);
         if (lines.length >= 2 && lines[0].indexOf('-->') > -1) {
           var times = lines[0].split('-->');
           var st = parseTime(times[0].trim()), en = parseTime(times[1].trim());
-          var text = lines.slice(1).join(' ');
           var row = document.createElement('div');
           row.className = 't-row';
-          row.innerHTML = '<span class="t-time">' + times[0].trim().slice(3,8) + '</span><span>' + text + '</span>';
+          row.innerHTML = '<span class="t-time">' + times[0].trim().slice(3,8) + '</span><span>' + lines.slice(1).join(' ') + '</span>';
           row.onclick = function(){ vid.currentTime = st; vid.play(); };
           box.appendChild(row);
-          cues.push({st: st, en: en, el: row});
+          cues.push({st:st, en:en, el:row});
         }
       });
     });
   }
+
+  btnVi.onclick = function(){ audioMode='vi'; btnVi.classList.add('active'); btnEn.classList.remove('active'); var t=vid.currentTime||0, pl=!vid.paused; loadEpisode(curIdx, pl); vid.addEventListener('loadedmetadata', function m(){vid.removeEventListener('loadedmetadata',m); vid.currentTime=t;}); };
+  btnEn.onclick = function(){ audioMode='en'; btnEn.classList.add('active'); btnVi.classList.remove('active'); var t=vid.currentTime||0, pl=!vid.paused; loadEpisode(curIdx, pl); vid.addEventListener('loadedmetadata', function m(){vid.removeEventListener('loadedmetadata',m); vid.currentTime=t;}); };
+  subBtns.vi.onclick = function(){ subMode='vi'; applySub(); };
+  subBtns.en.onclick = function(){ subMode='en'; applySub(); };
+  subBtns.off.onclick = function(){ subMode='off'; applySub(); };
+  document.querySelectorAll('.ep-btn').forEach(function(b){ b.onclick = function(){ loadEpisode(+b.getAttribute('data-idx'), true); }; });
   vid.addEventListener('timeupdate', function(){
     var cur = vid.currentTime;
-    cues.forEach(function(c){
-      var hit = cur >= c.st && cur <= c.en;
-      c.el.classList.toggle('now', hit);
-      if (hit) c.el.scrollIntoView({block:'nearest', behavior:'smooth'});
-    });
+    cues.forEach(function(c){ var h=cur>=c.st&&cur<=c.en; c.el.classList.toggle('now',h); if(h) c.el.scrollIntoView({block:'nearest',behavior:'smooth'}); });
   });
-  setSub('vi');
+  vid.addEventListener('ended', function(){
+    if (document.getElementById('contPlay').checked && curIdx + 1 < EPS.length) loadEpisode(curIdx + 1, true);
+  });
+  loadEpisode(0, false);
 })();
 </script>
 </body>

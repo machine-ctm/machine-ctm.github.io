@@ -11,6 +11,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-series-cover.png"/>
     <item>
+      <title>Fundamental Manufacturing Processes (FMP) Video Series Mini Catalog (English Audiobook)</title>
+      <link>https://machine-ctm.github.io/course/#books</link>
+      <guid isPermaLink="false">mfg-fmp-mini-catalog-en</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 -0700</pubDate>
+      <description>Complete English audio edition of the Fundamental Manufacturing Processes Video Series Catalog covering forty-four training programs.</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-fmp-mini-catalog/mfg-fmp-mini-catalog-en.mp3" length="55370924" type="audio/mpeg"/>
+      <itunes:duration>23:04</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-fmp-mini-catalog/mfg-fmp-mini-catalog-en-cover.png"/>
+    </item>
+    <item>
       <title>Fundamental Manufacturing Processes Playlist (English Audiobook)</title>
       <link>https://machine-ctm.github.io/course/#books</link>
       <guid isPermaLink="false">mfg-fundamental-manufacturing-processes-en</guid>

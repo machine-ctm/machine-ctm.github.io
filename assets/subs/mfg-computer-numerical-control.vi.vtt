@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:06.000 --> 00:00:10.500
+Do sự đa dạng về chủng loại máy công cụ và ứng dụng thực tế,
+
+00:00:10.500 --> 00:00:16.700
+bài học này tập trung chủ yếu vào các nguyên lý điều khiển số bằng máy tính cơ bản
+
+00:00:16.700 --> 00:00:19.900
+của trung tâm gia công phay đứng.
+
+00:00:19.900 --> 00:00:25.900
+Trung tâm gia công phay đứng thường có ba trục chuyển động tịnh tiến,
+
+00:00:25.900 --> 00:00:30.100
+mỗi trục được gán một ký hiệu chữ cái hay địa chỉ riêng.
+
+00:00:30.100 --> 00:00:35.800
+Chuyển động sang trái phải của bàn máy gọi là trục ích.
+
+00:00:35.800 --> 00:00:40.800
+Chuyển động tiến lùi của bàn máy gọi là trục y,
+
+00:00:40.800 --> 00:00:46.800
+còn chuyển động lên xuống của đầu trục chính theo thân máy gọi là trục dét.
+
+00:00:46.800 --> 00:00:52.800
+Nếu lắp thêm bàn quay lên bàn máy, máy sẽ có thêm trục quay thứ tư,
+
+00:00:52.800 --> 00:00:55.800
+được gọi là trục a.
+
+00:00:55.800 --> 00:01:00.800
+Phương pháp định vị chính xác dọc theo từng trục cho mọi loại máy
+
+00:01:00.800 --> 00:01:04.800
+được thực hiện bằng hệ tọa độ Đề-các vuông góc.
+
+00:01:04.800 --> 00:01:11.800
+Trên trung tâm gia công phay đứng, đường chuẩn nằm ngang của hệ tọa độ vuông góc
+
+00:01:11.800 --> 00:01:19.800
+biểu diễn trục ích, còn đường chuẩn thẳng đứng biểu diễn trục y.
+
+00:01:19.800 --> 00:01:26.800
+Trục dét nằm vuông góc với cả hai trục ích và trục y.
+
+00:01:26.800 --> 00:01:31.800
+Bước dịch chuyển trên tất cả các trục chuẩn được quy định theo đơn vị đo chiều dài.
+
+00:01:31.800 --> 00:01:38.800
+Với đa số máy dùng hệ inch, bước dịch chuyển nhỏ nhất là một phần mười nghìn inch.
+
+00:01:38.800 --> 00:01:45.800
+Với các máy dùng hệ mét, bước dịch chuyển nhỏ nhất thường là một phần nghìn milimét.
+
+00:01:45.800 --> 00:01:51.800
+Hệ tọa độ vuông góc cho phép xác định bằng toán học các điểm trong không gian,
+
+00:01:51.800 --> 00:01:56.800
+gọi là các tọa độ giữa hai hoặc nhiều trục máy.
+
+00:01:56.800 --> 00:02:02.800
+Mỗi tọa độ là một vị trí thực tế mà máy được lập trình để di chuyển qua.
+
+00:02:02.800 --> 00:02:06.800
+Các tọa độ này biểu thị vị trí tâm của dụng cụ cắt,
+
+00:02:06.800 --> 00:02:10.800
+và được gọi chung là đường chạy dao.

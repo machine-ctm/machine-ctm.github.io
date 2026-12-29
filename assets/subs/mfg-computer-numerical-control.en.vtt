@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:06.000 --> 00:00:10.500
+Because of the diversity of machine tool types and applications,
+
+00:00:10.500 --> 00:00:16.700
+this program will concentrate primarily on the basic computer numerical control principles
+
+00:00:16.700 --> 00:00:19.900
+of a vertical milling machining center.
+
+00:00:19.900 --> 00:00:25.900
+The vertical milling machining center typically has three linear axes of motion,
+
+00:00:25.900 --> 00:00:30.100
+with each assigned an alphabetic designator or address.
+
+00:00:30.100 --> 00:00:35.800
+The table's motion side to side is called the X-axis.
+
+00:00:35.800 --> 00:00:40.800
+The table's motion in and out is called the Y-axis,
+
+00:00:40.800 --> 00:00:46.800
+and the head movement up and down the column is called the Z-axis.
+
+00:00:46.800 --> 00:00:52.800
+If a rotary table is added on the machine table, then there is a fourth rotary axis,
+
+00:00:52.800 --> 00:00:55.800
+which is called the A-axis.
+
+00:00:55.800 --> 00:01:00.800
+The method of accurate positioning along each axis for all machine types
+
+00:01:00.800 --> 00:01:04.800
+is achieved using the rectangular coordinate system.
+
+00:01:04.800 --> 00:01:11.800
+On the vertical milling machining center, the horizontal baseline of the rectangular coordinate system
+
+00:01:11.800 --> 00:01:19.800
+represents the X-axis, and the vertical baseline represents the Y-axis.
+
+00:01:19.800 --> 00:01:26.800
+The Z-axis is at a right angle perpendicular to both the X and Y axes.
+
+00:01:26.800 --> 00:01:31.800
+Increments for all baselines are specified in linear measurement.
+
+00:01:31.800 --> 00:01:38.800
+For most machines using the English system, the smallest increment is one ten-thousandth of an inch.
+
+00:01:38.800 --> 00:01:45.800
+For machines using metric, the smallest increment is usually one-thousandth of a millimeter.
+
+00:01:45.800 --> 00:01:51.800
+The rectangular coordinate system allows the mathematical plotting of points in space,
+
+00:01:51.800 --> 00:01:56.800
+called coordinates among two or more machine axes.
+
+00:01:56.800 --> 00:02:02.800
+Each coordinate is an actual physical location that the machine is instructed to move through.
+
+00:02:02.800 --> 00:02:06.800
+These coordinates indicate the position of the cutting tool center,
+
+00:02:06.800 --> 00:02:10.800
+and are collectively called the tool path.

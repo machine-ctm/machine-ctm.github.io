@@ -11,24 +11,134 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-series-cover.png"/>
     <item>
+      <title>Danh mục Chuỗi Video Quy trình Chế tạo Cơ bản (Sách nói Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#books</link>
+      <guid isPermaLink="false">mfg-fmp-mini-catalog-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 -0700</pubDate>
+      <description>Bản sách nói tiếng Việt đầy đủ Danh mục Chuỗi Video Quy trình Chế tạo Cơ bản gồm bốn mươi bốn chương trình đào tạo.</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-fmp-mini-catalog/mfg-fmp-mini-catalog-vi.mp3" length="45420524" type="audio/mpeg"/>
+      <itunes:duration>18:55</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-fmp-mini-catalog/mfg-fmp-mini-catalog-vi-cover.png"/>
+    </item>
+    <item>
       <title>Danh sách Phát Quy trình Chế tạo Cơ bản (Sách nói Tiếng Việt)</title>
       <link>https://machine-ctm.github.io/vi/course/#books</link>
       <guid isPermaLink="false">mfg-fundamental-manufacturing-processes-vi</guid>
       <pubDate>Tue, 29 Dec 2026 09:45:00 -0700</pubDate>
-      <description>Bản sách nói tiếng Việt đầy đủ của tài liệu Danh sách Phát Quy trình Chế tạo Cơ bản gồm bốn mươi bốn chủ đề gia công và sản xuất.</description>
+      <description>Bản sách nói tiếng Việt đầy đủ của tài liệu Danh sách Phát Quy trình Chế tạo Cơ bản.</description>
       <enclosure url="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fundamental-manufacturing-processes-vi.mp3" length="7263404" type="audio/mpeg"/>
       <itunes:duration>03:01</itunes:duration>
       <itunes:image href="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fmp-book-vi-cover.png"/>
     </item>
     <item>
-      <title>Tập 01: Hàn vảy cứng và Hàn thiếc (Bản thuyết minh Tiếng Việt)</title>
+      <title>Tập 01: Hàn vảy cứng và Hàn thiếc (Thuyết minh Tiếng Việt)</title>
       <link>https://machine-ctm.github.io/vi/course/#episodes</link>
       <guid isPermaLink="false">mfg-brazing-soldering-vi</guid>
-      <pubDate>Tue, 29 Dec 2026 09:45:00 -0700</pubDate>
-      <description>Bài giảng tiếng Việt về chất trợ dung, kim loại điền đầy, khe hở mối nối mao dẫn và các phương pháp hàn vảy cứng phổ biến.</description>
+      <pubDate>Tue, 29 Dec 2026 11:01:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 01: Hàn vảy cứng và Hàn thiếc (Brazing &amp; Soldering).</description>
       <enclosure url="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-vi.mp3" length="6290924" type="audio/mpeg"/>
       <itunes:duration>02:37</itunes:duration>
       <itunes:image href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 02: Đúc kim loại (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-casting-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:02:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 02: Đúc kim loại (Casting).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-casting/mfg-casting-vi.mp3" length="3783596" type="audio/mpeg"/>
+      <itunes:duration>01:34</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-casting/mfg-casting-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 03: Vật liệu Composite và Chế tạo (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-composite-materials-and-manufacturing-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:03:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 03: Vật liệu Composite và Chế tạo (Composite Materials and Manufacturing).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-composite-materials-and-manufacturing/mfg-composite-materials-and-manufacturing-vi.mp3" length="2824076" type="audio/mpeg"/>
+      <itunes:duration>01:10</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-composite-materials-and-manufacturing/mfg-composite-materials-and-manufacturing-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 04: Điều khiển Số bằng Máy tính (CNC) (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-computer-numerical-control-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:04:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 04: Điều khiển Số bằng Máy tính (CNC) (Computer Numerical Control).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-computer-numerical-control/mfg-computer-numerical-control-vi.mp3" length="5463596" type="audio/mpeg"/>
+      <itunes:duration>02:16</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-computer-numerical-control/mfg-computer-numerical-control-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 05: Hình học Dụng cụ Cắt (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-cutting-tool-geometries-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:05:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 05: Hình học Dụng cụ Cắt (Cutting Tool Geometries).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-cutting-tool-geometries/mfg-cutting-tool-geometries-vi.mp3" length="4244204" type="audio/mpeg"/>
+      <itunes:duration>01:46</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-cutting-tool-geometries/mfg-cutting-tool-geometries-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 06: Vật liệu Dụng cụ Cắt (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-cutting-tool-materials-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:06:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 06: Vật liệu Dụng cụ Cắt (Cutting Tool Materials).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-cutting-tool-materials/mfg-cutting-tool-materials-vi.mp3" length="3439724" type="audio/mpeg"/>
+      <itunes:duration>01:25</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-cutting-tool-materials/mfg-cutting-tool-materials-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 07: Quy trình Làm sạch Bavia (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-deburring-processes-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:07:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 07: Quy trình Làm sạch Bavia (Deburring Processes).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-deburring-processes/mfg-deburring-processes-vi.mp3" length="5250092" type="audio/mpeg"/>
+      <itunes:duration>02:11</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-deburring-processes/mfg-deburring-processes-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 08: Đúc Áp lực (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-die-casting-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:08:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 08: Đúc Áp lực (Die Casting).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-die-casting/mfg-die-casting-vi.mp3" length="4860716" type="audio/mpeg"/>
+      <itunes:duration>02:01</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-die-casting/mfg-die-casting-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 09: Gia công Tia lửa Điện (EDM) (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-electrical-discharge-machining-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:09:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 09: Gia công Tia lửa Điện (EDM) (Electrical Discharge Machining).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-electrical-discharge-machining/mfg-electrical-discharge-machining-vi.mp3" length="4407596" type="audio/mpeg"/>
+      <itunes:duration>01:50</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-electrical-discharge-machining/mfg-electrical-discharge-machining-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 10: Quy trình Ép đùn (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-extrusion-processes-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:10:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 10: Quy trình Ép đùn (Extrusion Processes).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-extrusion-processes/mfg-extrusion-processes-vi.mp3" length="5453228" type="audio/mpeg"/>
+      <itunes:duration>02:16</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-extrusion-processes/mfg-extrusion-processes-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 11: Ghép nối và Lắp ráp (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-fastening-assembly-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:11:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 11: Ghép nối và Lắp ráp (Fastening &amp; Assembly).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-fastening-assembly/mfg-fastening-assembly-vi.mp3" length="3566060" type="audio/mpeg"/>
+      <itunes:duration>01:29</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-fastening-assembly/mfg-fastening-assembly-cover.png"/>
     </item>
   </channel>
 </rss>
