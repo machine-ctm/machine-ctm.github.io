@@ -148,4 +148,26 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://machine-ctm.github.io/media/"/>
     <xhtml:link rel="alternate" hreflang="vi" href="https://machine-ctm.github.io/vi/media/"/>
   </url>
+  <url>
+    <loc>https://machine-ctm.github.io/course/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://machine-ctm.github.io/course/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://machine-ctm.github.io/vi/course/"/>
+  </url>
+  <url>
+    <loc>https://machine-ctm.github.io/vi/course/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://machine-ctm.github.io/course/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://machine-ctm.github.io/vi/course/"/>
+  </url>
+  <url>
+    <loc>https://machine-ctm.github.io/vi/books/danh-sach-phat-quy-trinh-che-tao-co-ban.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

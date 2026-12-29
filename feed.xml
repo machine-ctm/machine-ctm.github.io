@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Fundamentals of Modern Manufacturing — English Audio</title>
+    <link>https://machine-ctm.github.io/course/</link>
+    <atom:link href="https://machine-ctm.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>English audiobooks and manufacturing process audio lessons from Machine Building (machine-ctm.github.io).</description>
+    <language>en-us</language>
+    <itunes:author>Machine Building</itunes:author>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-series-cover.png"/>
+    <item>
+      <title>Fundamental Manufacturing Processes Playlist (English Audiobook)</title>
+      <link>https://machine-ctm.github.io/course/#books</link>
+      <guid isPermaLink="false">mfg-fundamental-manufacturing-processes-en</guid>
+      <pubDate>Tue, 29 Dec 2026 09:45:00 -0700</pubDate>
+      <description>Full English audio edition of the Fundamental Manufacturing Processes Playlist covering forty-four core manufacturing processes.</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fundamental-manufacturing-processes-en.mp3" length="6511724" type="audio/mpeg"/>
+      <itunes:duration>02:42</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fmp-book-en-cover.png"/>
+    </item>
+  </channel>
+</rss>

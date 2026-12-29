@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fundamentals of Modern Manufacturing — Localized Course &amp; Audiobooks</title>
+<meta name="description" content="Bilingual course player (VI dub, EN original, toggleable EN/VI subtitles), translated Vietnamese PDFs, and EN/VI audiobooks for Fundamentals of Modern Manufacturing.">
+<link rel="canonical" href="https://machine-ctm.github.io/course/">
+<link rel="alternate" hreflang="en" href="https://machine-ctm.github.io/course/">
+<link rel="alternate" hreflang="vi" href="https://machine-ctm.github.io/vi/course/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chế tạo máy / Machine Building">
+<meta property="og:title" content="Fundamentals of Modern Manufacturing — Localized Course &amp; Audiobooks">
+<meta property="og:description" content="Localized video course (VI dub + EN/VI subtitles), translated Vietnamese PDFs, and EN/VI audiobooks.">
+<meta property="og:url" content="https://machine-ctm.github.io/course/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  .cplayer{background:#0b1016;border-radius:12px;overflow:hidden;margin-bottom:14px}
+  .cplayer video{width:100%;display:block;aspect-ratio:16/9}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 16px}
+  .controls .btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .transcript{max-height:220px;overflow-y:auto;border:1px solid var(--line);border-radius:8px;padding:12px;background:var(--bg2);font-size:13.5px}
+  .t-row{padding:5px 8px;border-radius:6px;cursor:pointer;display:flex;gap:10px}
+  .t-row:hover{background:rgba(194,84,11,.08)}
+  .t-row.now{background:rgba(194,84,11,.15);font-weight:600}
+  .t-time{font-family:var(--mono,monospace);font-size:11.5px;color:var(--muted);min-width:48px}
+  .cover-sm{width:96px;height:96px;border-radius:10px;object-fit:cover;border:1px solid var(--line)}
+  .badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;background:var(--bg2);border:1px solid var(--line);margin-right:6px}
+  @media (max-width:700px){details.m-filter{margin-bottom:14px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html" aria-label="Chế tạo máy">
+      <span class="brand-txt"><strong>Chế tạo máy</strong><em>Machine Building</em></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a class="nav-link" href="../index.html">Home</a>
+      <a class="nav-link" href="../books/">Books</a>
+      <a class="nav-link" href="../media/">Media</a>
+      <a class="nav-link active" href="index.html">Course</a>
+    </nav>
+    <div class="bar-right">
+      <div class="lang"><span class="on">EN</span><span class="lang-sep">/</span><a href="../vi/course/" style="color:inherit">VI</a></div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="kicker"><span class="dot"></span>Localized Series · Pilot (1 / 44 Videos · 1 / 3 Books)</span>
+        <h1>Fundamentals of Modern Manufacturing<span class="thin">Vietnamese Dubs, EN/VI Subtitles &amp; Audiobooks</span></h1>
+        <p class="lede">Watch with Vietnamese voiceover (default) or original English audio, toggleable EN/VI subtitles, scrolling transcript, plus translated PDFs and EN/VI audiobooks.</p>
+        <div class="hero-cta">
+          <a class="btn btn-p" href="#episodes">Watch Episode 01 →</a>
+          <a class="btn btn-s" href="#books">Books &amp; Audiobooks</a>
+          <a class="btn btn-s" href="../feed.xml">EN RSS Feed</a>
+          <a class="btn btn-s" href="../vi/feed.xml">VI RSS Feed</a>
+        </div>
+      </div>
+      <div class="figure">
+        <img src="../assets/covers/mfg-series-cover.png" alt="Fundamentals of Modern Manufacturing cover" style="width:220px;height:220px;border-radius:14px;object-fit:cover;border:1px solid var(--line)">
+        <div class="figcap">Pilot Live: 1/44 Videos · 1/3 Books</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="episodes">
+    <div class="wrap">
+      <details class="m-filter" open>
+        <summary style="cursor:pointer;font-weight:600;margin-bottom:10px">Filter &amp; Playback Options</summary>
+        <div class="controls">
+          <label><input type="checkbox" id="contPlay" checked> Continuous play</label>
+          <span class="badge">VI Dub Default</span>
+          <span class="badge">EN / VI Subtitles</span>
+        </div>
+      </details>
+
+      <div class="card">
+        <div style="display:flex;gap:14px;align-items:center;margin-bottom:14px;flex-wrap:wrap">
+          <img class="cover-sm" src="../assets/covers/mfg-brazing-soldering-cover.png" alt="Episode 01 cover">
+          <div>
+            <span class="n">EPISODE 01 · 02:37</span>
+            <h2 style="margin:2px 0">Brazing &amp; Soldering <span class="dim" style="font-weight:400">/ Hàn vảy cứng và Hàn thiếc</span></h2>
+            <p class="dim" style="margin:0">Brazing fluxes, filler metals, capillary joint clearances, and common brazing methods.</p>
+          </div>
+        </div>
+
+        <div class="cplayer">
+          <video id="vid" controls preload="metadata" playsinline poster="../assets/covers/mfg-brazing-soldering-cover.png">
+            <source id="vsrc" src="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-vi.mp4" type="video/mp4">
+            <track id="trk-vi" kind="subtitles" srclang="vi" label="Tiếng Việt" src="../assets/subs/mfg-brazing-soldering.vi.vtt" default>
+            <track id="trk-en" kind="subtitles" srclang="en" label="English" src="../assets/subs/mfg-brazing-soldering.en.vtt">
+          </video>
+        </div>
+
+        <div class="controls">
+          <button class="btn btn-s active" id="btn-vi-dub" type="button">Audio: VI Dub</button>
+          <button class="btn btn-s" id="btn-en-aud" type="button">Audio: EN Original</button>
+          <button class="btn btn-s active" id="sub-vi" type="button">Subs: VI</button>
+          <button class="btn btn-s" id="sub-en" type="button">Subs: EN</button>
+          <button class="btn btn-s" id="sub-off" type="button">Subs: Off</button>
+          <a class="btn btn-s" href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-vi.mp3" target="_blank" rel="noopener">MP3 (VI)</a>
+        </div>
+
+        <div class="transcript" id="transcript" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="books">
+    <div class="wrap">
+      <h2>Books &amp; EN/VI Audiobooks <span class="dim" style="font-size:.65em">(1 / 3 Live · 2 Queued)</span></h2>
+      <div class="grid c2">
+        <div class="card">
+          <div style="display:flex;gap:14px;align-items:center;margin-bottom:10px">
+            <img class="cover-sm" src="../assets/covers/mfg-fmp-book-en-cover.png" alt="English Audiobook Cover">
+            <div>
+              <span class="n">ENGLISH AUDIOBOOK · 02:42</span>
+              <h3>Fundamental Manufacturing Processes Playlist</h3>
+            </div>
+          </div>
+          <audio controls preload="none" style="width:100%;margin-bottom:10px" src="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fundamental-manufacturing-processes-en.mp3"></audio>
+          <div class="hero-cta">
+            <a class="btn btn-s" href="../media/read.html?file=mfg-fundamental-manufacturing-processes.pdf&amp;title=Fundamental%20Manufacturing%20Processes">Read EN PDF</a>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;gap:14px;align-items:center;margin-bottom:10px">
+            <img class="cover-sm" src="../assets/covers/mfg-fmp-book-vi-cover.png" alt="Vietnamese Audiobook Cover">
+            <div>
+              <span class="n">VIETNAMESE AUDIOBOOK · 03:01</span>
+              <h3>Danh sách Phát Quy trình Chế tạo Cơ bản</h3>
+            </div>
+          </div>
+          <audio controls preload="none" style="width:100%;margin-bottom:10px" src="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fundamental-manufacturing-processes-vi.mp3"></audio>
+          <div class="hero-cta">
+            <a class="btn btn-p" href="../vi/books/danh-sach-phat-quy-trinh-che-tao-co-ban.html">Read VI Edition →</a>
+            <a class="btn btn-s" href="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fundamental-manufacturing-processes-vi.pdf" target="_blank" rel="noopener">VI PDF</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+(function(){
+  var vid = document.getElementById('vid');
+  var srcEl = document.getElementById('vsrc');
+  var VI_URL = 'https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-vi.mp4';
+  var EN_URL = 'https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering.mp4';
+  var btnVi = document.getElementById('btn-vi-dub');
+  var btnEn = document.getElementById('btn-en-aud');
+
+  function switchAudio(url, activeBtn, otherBtn) {
+    var t = vid.currentTime || 0;
+    var playing = !vid.paused;
+    srcEl.src = url;
+    vid.load();
+    vid.addEventListener('loadedmetadata', function onMeta(){
+      vid.removeEventListener('loadedmetadata', onMeta);
+      vid.currentTime = t;
+      if (playing) vid.play();
+    });
+    activeBtn.classList.add('active');
+    otherBtn.classList.remove('active');
+  }
+  btnVi.onclick = function(){ switchAudio(VI_URL, btnVi, btnEn); };
+  btnEn.onclick = function(){ switchAudio(EN_URL, btnEn, btnVi); };
+
+  var subBtns = {vi: document.getElementById('sub-vi'), en: document.getElementById('sub-en'), off: document.getElementById('sub-off')};
+  function setSub(mode) {
+    for (var i = 0; i < vid.textTracks.length; i++) {
+      var tr = vid.textTracks[i];
+      tr.mode = (tr.language === mode) ? 'showing' : 'disabled';
+    }
+    Object.keys(subBtns).forEach(function(k){ subBtns[k].classList.toggle('active', k === mode); });
+    loadTranscript(mode === 'en' ? '../assets/subs/mfg-brazing-soldering.en.vtt' : '../assets/subs/mfg-brazing-soldering.vi.vtt');
+  }
+  subBtns.vi.onclick = function(){ setSub('vi'); };
+  subBtns.en.onclick = function(){ setSub('en'); };
+  subBtns.off.onclick = function(){ setSub('off'); };
+
+  var cues = [];
+  function parseTime(s){
+    var p = s.split(':');
+    return (+p[0])*3600 + (+p[1])*60 + parseFloat(p[2]);
+  }
+  function loadTranscript(url){
+    fetch(url).then(function(r){return r.text();}).then(function(txt){
+      cues = [];
+      var blocks = txt.trim().split(/\r?\n\r?\n/);
+      var box = document.getElementById('transcript');
+      box.innerHTML = '';
+      blocks.forEach(function(b){
+        var lines = b.split(/\r?\n/);
+        if (lines.length >= 2 && lines[0].indexOf('-->') > -1) {
+          var times = lines[0].split('-->');
+          var st = parseTime(times[0].trim()), en = parseTime(times[1].trim());
+          var text = lines.slice(1).join(' ');
+          var row = document.createElement('div');
+          row.className = 't-row';
+          row.innerHTML = '<span class="t-time">' + times[0].trim().slice(3,8) + '</span><span>' + text + '</span>';
+          row.onclick = function(){ vid.currentTime = st; vid.play(); };
+          box.appendChild(row);
+          cues.push({st: st, en: en, el: row});
+        }
+      });
+    });
+  }
+  vid.addEventListener('timeupdate', function(){
+    var cur = vid.currentTime;
+    cues.forEach(function(c){
+      var hit = cur >= c.st && cur <= c.en;
+      c.el.classList.toggle('now', hit);
+      if (hit) c.el.scrollIntoView({block:'nearest', behavior:'smooth'});
+    });
+  });
+  setSub('vi');
+})();
+</script>
+</body>
+</html>

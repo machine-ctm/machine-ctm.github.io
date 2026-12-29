@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cơ sở Chế tạo Hiện đại — Sách nói &amp; Bài giảng Tiếng Việt</title>
+    <link>https://machine-ctm.github.io/vi/course/</link>
+    <atom:link href="https://machine-ctm.github.io/vi/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Sách nói và bài giảng lồng tiếng Việt về các quy trình chế tạo hiện đại trên Chế tạo máy (machine-ctm.github.io).</description>
+    <language>vi</language>
+    <itunes:author>Chế tạo máy</itunes:author>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-series-cover.png"/>
+    <item>
+      <title>Danh sách Phát Quy trình Chế tạo Cơ bản (Sách nói Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#books</link>
+      <guid isPermaLink="false">mfg-fundamental-manufacturing-processes-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 09:45:00 -0700</pubDate>
+      <description>Bản sách nói tiếng Việt đầy đủ của tài liệu Danh sách Phát Quy trình Chế tạo Cơ bản gồm bốn mươi bốn chủ đề gia công và sản xuất.</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fundamental-manufacturing-processes-vi.mp3" length="7263404" type="audio/mpeg"/>
+      <itunes:duration>03:01</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-fundamental-manufacturing-processes/mfg-fmp-book-vi-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 01: Hàn vảy cứng và Hàn thiếc (Bản thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-brazing-soldering-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 09:45:00 -0700</pubDate>
+      <description>Bài giảng tiếng Việt về chất trợ dung, kim loại điền đầy, khe hở mối nối mao dẫn và các phương pháp hàn vảy cứng phổ biến.</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-vi.mp3" length="6290924" type="audio/mpeg"/>
+      <itunes:duration>02:37</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-brazing-soldering-cover.png"/>
+    </item>
+  </channel>
+</rss>
