@@ -10,7 +10,17 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-series-cover.png"/>
-            <item>
+                <item>
+      <title>Groover Chương 5: Kích thước, Bề mặt và Đo lường (Sách nói Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#books</link>
+      <guid isPermaLink="false">mfg-groover-ch05-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 20:35:00 -0700</pubDate>
+      <description>Bản sách nói tiếng Việt Chương 5 giáo trình Fundamentals of Modern Manufacturing (Mikell P. Groover).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-groover-ch05/mfg-groover-ch05-vi.mp3" length="16269164" type="audio/mpeg"/>
+      <itunes:duration>06:47</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-groover-ch05/mfg-groover-ch05-vi-cover.png"/>
+    </item>
+    <item>
       <title>Groover Chương 2: Bản chất của Vật liệu (Sách nói Tiếng Việt)</title>
       <link>https://machine-ctm.github.io/vi/course/#books</link>
       <guid isPermaLink="false">mfg-groover-ch02-vi</guid>

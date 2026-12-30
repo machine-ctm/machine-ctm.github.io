@@ -10,7 +10,17 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-series-cover.png"/>
-            <item>
+                <item>
+      <title>Groover Chapter 5: Dimensions, Surfaces, and Their Measurement (English Audiobook)</title>
+      <link>https://machine-ctm.github.io/course/#books</link>
+      <guid isPermaLink="false">mfg-groover-ch05-en</guid>
+      <pubDate>Tue, 29 Dec 2026 20:35:00 -0700</pubDate>
+      <description>Chapter 5 of Fundamentals of Modern Manufacturing (4th Edition) by Mikell P. Groover.</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-groover-ch05/mfg-groover-ch05-en.mp3" length="130124204" type="audio/mpeg"/>
+      <itunes:duration>54:13</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-groover-ch05/mfg-groover-ch05-en-cover.png"/>
+    </item>
+    <item>
       <title>Groover Chapter 2: The Nature of Materials (English Audiobook)</title>
       <link>https://machine-ctm.github.io/course/#books</link>
       <guid isPermaLink="false">mfg-groover-ch02-en</guid>
