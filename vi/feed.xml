@@ -10,7 +10,37 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-series-cover.png"/>
-        <item>
+            <item>
+      <title>Groover Chương 2: Bản chất của Vật liệu (Sách nói Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#books</link>
+      <guid isPermaLink="false">mfg-groover-ch02-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 19:22:00 -0700</pubDate>
+      <description>Bản sách nói tiếng Việt Chương 2: Bản chất của Vật liệu giáo trình Fundamentals of Modern Manufacturing (Mikell P. Groover).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-groover-ch02/mfg-groover-ch02-vi.mp3" length="16129004" type="audio/mpeg"/>
+      <itunes:duration>06:43</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-groover-ch02/mfg-groover-ch02-vi-cover.png"/>
+    </item>
+    <item>
+      <title>Groover Chương 3: Cơ tính của Vật liệu (Sách nói Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#books</link>
+      <guid isPermaLink="false">mfg-groover-ch03-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 19:23:00 -0700</pubDate>
+      <description>Bản sách nói tiếng Việt Chương 3: Cơ tính của Vật liệu giáo trình Fundamentals of Modern Manufacturing (Mikell P. Groover).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-groover-ch03/mfg-groover-ch03-vi.mp3" length="14362604" type="audio/mpeg"/>
+      <itunes:duration>05:59</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-groover-ch03/mfg-groover-ch03-vi-cover.png"/>
+    </item>
+    <item>
+      <title>Groover Chương 4: Tính chất Vật lý của Vật liệu (Sách nói Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#books</link>
+      <guid isPermaLink="false">mfg-groover-ch04-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 19:24:00 -0700</pubDate>
+      <description>Bản sách nói tiếng Việt Chương 4: Tính chất Vật lý của Vật liệu giáo trình Fundamentals of Modern Manufacturing (Mikell P. Groover).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-groover-ch04/mfg-groover-ch04-vi.mp3" length="9300524" type="audio/mpeg"/>
+      <itunes:duration>03:52</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-groover-ch04/mfg-groover-ch04-vi-cover.png"/>
+    </item>
+    <item>
       <title>Groover Chương 1: Giới thiệu và Tổng quan về Chế tạo (Sách nói Tiếng Việt)</title>
       <link>https://machine-ctm.github.io/vi/course/#books</link>
       <guid isPermaLink="false">mfg-groover-ch01-vi</guid>

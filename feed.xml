@@ -10,7 +10,37 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-series-cover.png"/>
-        <item>
+            <item>
+      <title>Groover Chapter 2: The Nature of Materials (English Audiobook)</title>
+      <link>https://machine-ctm.github.io/course/#books</link>
+      <guid isPermaLink="false">mfg-groover-ch02-en</guid>
+      <pubDate>Tue, 29 Dec 2026 19:22:00 -0700</pubDate>
+      <description>Chapter 2: The Nature of Materials of Fundamentals of Modern Manufacturing (4th Edition) by Mikell P. Groover.</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-groover-ch02/mfg-groover-ch02-en.mp3" length="82801964" type="audio/mpeg"/>
+      <itunes:duration>34:30</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-groover-ch02/mfg-groover-ch02-en-cover.png"/>
+    </item>
+    <item>
+      <title>Groover Chapter 3: Mechanical Properties of Materials (English Audiobook)</title>
+      <link>https://machine-ctm.github.io/course/#books</link>
+      <guid isPermaLink="false">mfg-groover-ch03-en</guid>
+      <pubDate>Tue, 29 Dec 2026 19:23:00 -0700</pubDate>
+      <description>Chapter 3: Mechanical Properties of Materials of Fundamentals of Modern Manufacturing (4th Edition) by Mikell P. Groover.</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-groover-ch03/mfg-groover-ch03-en.mp3" length="177576044" type="audio/mpeg"/>
+      <itunes:duration>01:13:59</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-groover-ch03/mfg-groover-ch03-en-cover.png"/>
+    </item>
+    <item>
+      <title>Groover Chapter 4: Physical Properties of Materials (English Audiobook)</title>
+      <link>https://machine-ctm.github.io/course/#books</link>
+      <guid isPermaLink="false">mfg-groover-ch04-en</guid>
+      <pubDate>Tue, 29 Dec 2026 19:24:00 -0700</pubDate>
+      <description>Chapter 4: Physical Properties of Materials of Fundamentals of Modern Manufacturing (4th Edition) by Mikell P. Groover.</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-groover-ch04/mfg-groover-ch04-en.mp3" length="66413804" type="audio/mpeg"/>
+      <itunes:duration>27:40</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-groover-ch04/mfg-groover-ch04-en-cover.png"/>
+    </item>
+    <item>
       <title>Groover Chapter 1: Introduction and Overview of Manufacturing (English Audiobook)</title>
       <link>https://machine-ctm.github.io/course/#books</link>
       <guid isPermaLink="false">mfg-groover-ch01-en</guid>
