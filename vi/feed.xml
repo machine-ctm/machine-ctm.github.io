@@ -10,6 +10,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://archive.org/download/machine-ctm-mfg-brazing-soldering/mfg-series-cover.png"/>
+        <item>
+      <title>Groover Chương 1: Giới thiệu và Tổng quan về Chế tạo (Sách nói Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#books</link>
+      <guid isPermaLink="false">mfg-groover-ch01-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 -0700</pubDate>
+      <description>Bản sách nói tiếng Việt Chương 1 giáo trình Fundamentals of Modern Manufacturing (Mikell P. Groover, tái bản lần 4).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-groover-ch01/mfg-groover-ch01-vi.mp3" length="44117804" type="audio/mpeg"/>
+      <itunes:duration>18:23</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-groover-ch01/mfg-groover-ch01-vi-cover.png"/>
+    </item>
     <item>
       <title>Danh mục Chuỗi Video Quy trình Chế tạo Cơ bản (Sách nói Tiếng Việt)</title>
       <link>https://machine-ctm.github.io/vi/course/#books</link>
