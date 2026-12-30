@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:06.380 --> 00:00:10.380
+Tất cả các phương pháp cắt này đều có những ưu điểm chung.
+
+00:00:11.380 --> 00:00:14.380
+Khác với các phương pháp gia công dùng lực cơ học,
+
+00:00:14.380 --> 00:00:19.380
+chúng không đòi hỏi nhiều loại dao cắt tiêu hao để tạo hình chi tiết
+
+00:00:19.380 --> 00:00:23.380
+cũng như không cần đồ gá kẹp chặt phức tạp.
+
+00:00:23.380 --> 00:00:29.380
+Tuy nhiên, các quy trình này tiêu tốn vật tư như bép cắt, khí cắt,
+
+00:00:30.380 --> 00:00:32.380
+hạt mài,
+
+00:00:32.380 --> 00:00:36.380
+hoặc đôi khi tiêu thụ lượng điện năng đáng kể.
+
+00:00:37.380 --> 00:00:41.380
+Các quy trình cắt nhiệt có chung hai nhược điểm chính.
+
+00:00:41.380 --> 00:00:45.380
+Thứ nhất, nhiệt làm biến đổi cấu trúc kim loại sát mép cắt,
+
+00:00:45.380 --> 00:00:48.380
+tạo ra vùng ảnh hưởng nhiệt.
+
+00:00:48.380 --> 00:00:52.380
+Vùng ảnh hưởng nhiệt này là khu vực vật liệu sau cắt
+
+00:00:52.380 --> 00:00:57.380
+có tổ chức tế vi và cơ tính khác biệt so với vật liệu nền.
+
+00:01:00.110 --> 00:01:05.110
+Thứ hai, dung sai kích thước có thể kém chính xác hơn so với cắt gọt bằng dao cứng,
+
+00:01:05.110 --> 00:01:09.110
+tùy thuộc vào phương pháp cắt và thông số công nghệ.
+
+00:01:10.110 --> 00:01:13.110
+Hơn nữa, trong một số trường hợp cắt nhiệt,
+
+00:01:13.110 --> 00:01:17.110
+có thể phải thực hiện các công đoạn làm sạch phụ tốn công
+
+00:01:17.110 --> 00:01:21.110
+như tẩy xỉ hoặc vảy kim loại bắn bám trên chi tiết.
+
+00:01:22.110 --> 00:01:25.110
+Cũng có các rủi ro an toàn liên quan đến khí cháy,
+
+00:01:25.110 --> 00:01:30.110
+ngọn lửa cắt, xỉ nóng, điện giật, độ ồn cao,
+
+00:01:30.110 --> 00:01:33.110
+và bức xạ hồ quang mạnh hoặc tia laser.
+
+00:01:34.110 --> 00:01:38.110
+Do đó cần trang bị đầy đủ bảo hộ mắt, tai và da
+
+00:01:38.110 --> 00:01:41.110
+trong các điều kiện vận hành cụ thể.
+
+00:01:41.110 --> 00:01:46.260
+Các quy trình cắt nhiệt và cắt tia nước hạt mài
+
+00:01:46.260 --> 00:01:50.260
+thường cắt vật liệu trên bàn máy hai trục ích y,
+
+00:01:51.260 --> 00:01:54.260
+nhưng cũng được kết hợp với robot cánh tay khớp nối
+
+00:01:54.260 --> 00:01:57.260
+hoặc hệ thống giàn cổng năm trục.
+
+00:01:58.260 --> 00:02:01.260
+Nhiều loại robot có thể mang mỏ cắt plasma,
+
+00:02:01.260 --> 00:02:04.260
+đầu cắt laser hoặc đầu cắt tia nước hạt mài
+
+00:02:04.260 --> 00:02:07.260
+cho đa dạng ứng dụng cắt khác nhau.
+
+00:02:08.260 --> 00:02:11.260
+Đôi khi các phương pháp cắt được kết hợp với nhau
+
+00:02:12.260 --> 00:02:14.260
+hoặc kết hợp cùng máy đột dập.
+
+00:02:14.260 --> 00:02:21.750
+Thông thường, nhiều chi tiết được cắt ra từ cùng một tấm kim loại hoặc phôi tấm.
+
+00:02:22.750 --> 00:02:25.750
+Việc sắp xếp bố trí các chi tiết trên tấm phôi gọi là xếp phôi tối ưu.
+
+00:02:27.750 --> 00:02:31.750
+Phần mềm xếp phôi giúp lập trình viên sắp xếp chi tiết và đường cắt
+
+00:02:31.750 --> 00:02:34.750
+nhằm tận dụng tối đa vật liệu tấm,
+
+00:02:34.750 --> 00:02:37.750
+giảm thiểu phế liệu trong quá trình cắt.

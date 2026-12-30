@@ -140,5 +140,335 @@
       <itunes:duration>01:29</itunes:duration>
       <itunes:image href="https://archive.org/download/machine-ctm-mfg-fastening-assembly/mfg-fastening-assembly-cover.png"/>
     </item>
+    <item>
+      <title>Tập 12: Rèn (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-forging-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:12:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 12: Rèn (Forging).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-forging/mfg-forging-vi.mp3" length="4432364" type="audio/mpeg"/>
+      <itunes:duration>01:51</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-forging/mfg-forging-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 13: Bánh răng và Chế tạo Bánh răng (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-gears-gear-manufacturing-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:13:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 13: Bánh răng và Chế tạo Bánh răng (Gears &amp; Gear Manufacturing).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-gears-gear-manufacturing/mfg-gears-gear-manufacturing-vi.mp3" length="5611244" type="audio/mpeg"/>
+      <itunes:duration>02:20</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-gears-gear-manufacturing/mfg-gears-gear-manufacturing-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 14: Mài (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-grinding-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:14:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 14: Mài (Grinding).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-grinding/mfg-grinding-vi.mp3" length="4415084" type="audio/mpeg"/>
+      <itunes:duration>01:50</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-grinding/mfg-grinding-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 15: Nhiệt luyện (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-heat-treating-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:15:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 15: Nhiệt luyện (Heat Treating).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-heat-treating/mfg-heat-treating-vi.mp3" length="5293484" type="audio/mpeg"/>
+      <itunes:duration>02:12</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-heat-treating/mfg-heat-treating-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 16: Gia công Lỗ (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-holemaking-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:16:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 16: Gia công Lỗ (Holemaking).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-holemaking/mfg-holemaking-vi.mp3" length="3309164" type="audio/mpeg"/>
+      <itunes:duration>01:23</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-holemaking/mfg-holemaking-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 17: Tạo hình Thủy lực (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-hydroforming-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:17:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 17: Tạo hình Thủy lực (Hydroforming).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-hydroforming/mfg-hydroforming-vi.mp3" length="4417964" type="audio/mpeg"/>
+      <itunes:duration>01:50</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-hydroforming/mfg-hydroforming-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 18: Robot Công nghiệp (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-industrial-robotics-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:18:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 18: Robot Công nghiệp (Industrial Robotics).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-industrial-robotics/mfg-industrial-robotics-vi.mp3" length="5844524" type="audio/mpeg"/>
+      <itunes:duration>02:26</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-industrial-robotics/mfg-industrial-robotics-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 19: Đo lường và Kiểm tra bằng Dưỡng (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-measurement-gaging-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:19:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 19: Đo lường và Kiểm tra bằng Dưỡng (Measurement &amp; Gaging).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-measurement-gaging/mfg-measurement-gaging-vi.mp3" length="4408364" type="audio/mpeg"/>
+      <itunes:duration>01:50</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-measurement-gaging/mfg-measurement-gaging-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 20: Thử nghiệm Cơ học và Không phá hủy (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-mechanical-non-destructive-testing-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:20:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 20: Thử nghiệm Cơ học và Không phá hủy (Mechanical &amp; Non-Destructive Testing).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-mechanical-non-destructive-testing/mfg-mechanical-non-destructive-testing-vi.mp3" length="4524524" type="audio/mpeg"/>
+      <itunes:duration>01:53</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-mechanical-non-destructive-testing/mfg-mechanical-non-destructive-testing-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 21: Dung dịch Trơn nguội Cắt gọt Kim loại (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-metalcutting-fluids-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:21:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 21: Dung dịch Trơn nguội Cắt gọt Kim loại (Metalcutting Fluids).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-metalcutting-fluids/mfg-metalcutting-fluids-vi.mp3" length="3937964" type="audio/mpeg"/>
+      <itunes:duration>01:38</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-metalcutting-fluids/mfg-metalcutting-fluids-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 22: Phay và Trung tâm Gia công (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-milling-machining-centers-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:22:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 22: Phay và Trung tâm Gia công (Milling &amp; Machining Centers).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-milling-machining-centers/mfg-milling-machining-centers-vi.mp3" length="5068844" type="audio/mpeg"/>
+      <itunes:duration>02:07</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-milling-machining-centers/mfg-milling-machining-centers-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 23: Sơn và Sơn Tĩnh điện (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-painting-powder-coating-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:23:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 23: Sơn và Sơn Tĩnh điện (Painting &amp; Powder Coating).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-painting-powder-coating/mfg-painting-powder-coating-vi.mp3" length="4258604" type="audio/mpeg"/>
+      <itunes:duration>01:47</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-painting-powder-coating/mfg-painting-powder-coating-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 24: Thổi Khuôn Nhựa (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-plastic-blow-molding-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:24:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 24: Thổi Khuôn Nhựa (Plastic Blow Molding).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-plastic-blow-molding/mfg-plastic-blow-molding-vi.mp3" length="3742124" type="audio/mpeg"/>
+      <itunes:duration>01:33</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-plastic-blow-molding/mfg-plastic-blow-molding-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 25: Ép phun Nhựa (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-plastic-injection-molding-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:25:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 25: Ép phun Nhựa (Plastic Injection Molding).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-plastic-injection-molding/mfg-plastic-injection-molding-vi.mp3" length="5730284" type="audio/mpeg"/>
+      <itunes:duration>02:23</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-plastic-injection-molding/mfg-plastic-injection-molding-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 26: Khuôn Ép phun Nhựa (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-plastic-injection-molds-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:26:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 26: Khuôn Ép phun Nhựa (Plastic Injection Molds).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-plastic-injection-molds/mfg-plastic-injection-molds-vi.mp3" length="5436524" type="audio/mpeg"/>
+      <itunes:duration>02:16</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-plastic-injection-molds/mfg-plastic-injection-molds-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 27: Tạo hình Nhiệt Nhựa (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-plastic-thermoforming-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:27:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 27: Tạo hình Nhiệt Nhựa (Plastic Thermoforming).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-plastic-thermoforming/mfg-plastic-thermoforming-vi.mp3" length="5118764" type="audio/mpeg"/>
+      <itunes:duration>02:08</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-plastic-thermoforming/mfg-plastic-thermoforming-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 28: Hoàn thiện Bề mặt Nhựa (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-plastics-finishing-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:28:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 28: Hoàn thiện Bề mặt Nhựa (Plastics Finishing).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-plastics-finishing/mfg-plastics-finishing-vi.mp3" length="2208044" type="audio/mpeg"/>
+      <itunes:duration>00:55</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-plastics-finishing/mfg-plastics-finishing-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 29: Gia công và Lắp ráp Nhựa (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-plastics-machining-assembly-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:29:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 29: Gia công và Lắp ráp Nhựa (Plastics Machining &amp; Assembly).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-plastics-machining-assembly/mfg-plastics-machining-assembly-vi.mp3" length="3040364" type="audio/mpeg"/>
+      <itunes:duration>01:16</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-plastics-machining-assembly/mfg-plastics-machining-assembly-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 30: Mạ và Phủ Bề mặt (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-plating-surface-coatings-youtube-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 30: Mạ và Phủ Bề mặt (Plating &amp; Surface Coatings - YouTube).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-plating-surface-coatings-youtube/mfg-plating-surface-coatings-youtube-vi.mp3" length="5357804" type="audio/mpeg"/>
+      <itunes:duration>02:14</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-plating-surface-coatings-youtube/mfg-plating-surface-coatings-youtube-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 31: Luyện kim Bột (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-powder-metallurgy-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:31:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 31: Luyện kim Bột (Powder Metallurgy).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-powder-metallurgy/mfg-powder-metallurgy-vi.mp3" length="4176044" type="audio/mpeg"/>
+      <itunes:duration>01:44</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-powder-metallurgy/mfg-powder-metallurgy-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 32: Máy Đột Dập (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-punch-presses-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:32:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 32: Máy Đột Dập (Punch Presses).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-punch-presses/mfg-punch-presses-vi.mp3" length="5737964" type="audio/mpeg"/>
+      <itunes:duration>02:23</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-punch-presses/mfg-punch-presses-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 33: Tạo mẫu Nhanh (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-rapid-prototyping-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:33:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 33: Tạo mẫu Nhanh (Rapid Prototyping).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-rapid-prototyping/mfg-rapid-prototyping-vi.mp3" length="5724524" type="audio/mpeg"/>
+      <itunes:duration>02:23</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-rapid-prototyping/mfg-rapid-prototyping-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 34: Cán Tạo hình (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-roll-forming-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:34:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 34: Cán Tạo hình (Roll Forming).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-roll-forming/mfg-roll-forming-vi.mp3" length="5097644" type="audio/mpeg"/>
+      <itunes:duration>02:07</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-roll-forming/mfg-roll-forming-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 35: Xử lý Cuộn Kim loại Tấm (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-sheet-metal-coil-processing-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:35:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 35: Xử lý Cuộn Kim loại Tấm (Sheet Metal Coil Processing).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-sheet-metal-coil-processing/mfg-sheet-metal-coil-processing-vi.mp3" length="5284844" type="audio/mpeg"/>
+      <itunes:duration>02:12</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-sheet-metal-coil-processing/mfg-sheet-metal-coil-processing-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 36: Cắt và Chấn Uốn Kim loại Tấm (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-sheet-metal-shearing-bending-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:36:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 36: Cắt và Chấn Uốn Kim loại Tấm (Sheet Metal Shearing &amp; Bending).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-sheet-metal-shearing-bending/mfg-sheet-metal-shearing-bending-vi.mp3" length="4232684" type="audio/mpeg"/>
+      <itunes:duration>01:46</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-sheet-metal-shearing-bending/mfg-sheet-metal-shearing-bending-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 37: Khuôn và Quy trình Dập Kim loại Tấm (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-sheet-metal-stamping-dies-processes-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:37:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 37: Khuôn và Quy trình Dập Kim loại Tấm (Sheet Metal Stamping Dies &amp; Processes).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-sheet-metal-stamping-dies-processes/mfg-sheet-metal-stamping-dies-processes-vi.mp3" length="6174764" type="audio/mpeg"/>
+      <itunes:duration>02:34</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-sheet-metal-stamping-dies-processes/mfg-sheet-metal-stamping-dies-processes-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 38: Máy Dập Kim loại Tấm (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-sheet-metal-stamping-presses-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:38:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 38: Máy Dập Kim loại Tấm (Sheet Metal Stamping Presses).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-sheet-metal-stamping-presses/mfg-sheet-metal-stamping-presses-vi.mp3" length="6340844" type="audio/mpeg"/>
+      <itunes:duration>02:38</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-sheet-metal-stamping-presses/mfg-sheet-metal-stamping-presses-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 39: Quy trình Cắt Nhiệt và Cắt Tia nước Hạt mài (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-thermal-abrasive-waterjet-cutting-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:39:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 39: Quy trình Cắt Nhiệt và Cắt Tia nước Hạt mài (Thermal &amp; Abrasive Waterjet Cutting).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-thermal-abrasive-waterjet-cutting/mfg-thermal-abrasive-waterjet-cutting-vi.mp3" length="6573164" type="audio/mpeg"/>
+      <itunes:duration>02:44</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-thermal-abrasive-waterjet-cutting/mfg-thermal-abrasive-waterjet-cutting-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 40: Gia công Ren (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-threading-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:40:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 40: Gia công Ren (Threading).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-threading/mfg-threading-vi.mp3" length="5192684" type="audio/mpeg"/>
+      <itunes:duration>02:10</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-threading/mfg-threading-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 41: Uốn Ống (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-tube-bending-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:41:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 41: Uốn Ống (Tube Bending).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-tube-bending/mfg-tube-bending-vi.mp3" length="3601004" type="audio/mpeg"/>
+      <itunes:duration>01:30</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-tube-bending/mfg-tube-bending-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 42: Tiện và Máy Tiện (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-turning-the-lathe-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:42:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 42: Tiện và Máy Tiện (Turning &amp; the Lathe).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-turning-the-lathe/mfg-turning-the-lathe-vi.mp3" length="5219564" type="audio/mpeg"/>
+      <itunes:duration>02:10</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-turning-the-lathe/mfg-turning-the-lathe-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 43: Hàn (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-welding-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:43:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 43: Hàn (Welding).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-welding/mfg-welding-vi.mp3" length="4969004" type="audio/mpeg"/>
+      <itunes:duration>02:04</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-welding/mfg-welding-cover.png"/>
+    </item>
+    <item>
+      <title>Tập 44: Đồ gá Kẹp chặt Phôi (Thuyết minh Tiếng Việt)</title>
+      <link>https://machine-ctm.github.io/vi/course/#episodes</link>
+      <guid isPermaLink="false">mfg-workholding-vi</guid>
+      <pubDate>Tue, 29 Dec 2026 11:44:00 -0700</pubDate>
+      <description>Bài giảng lồng tiếng Việt Tập 44: Đồ gá Kẹp chặt Phôi (Workholding).</description>
+      <enclosure url="https://archive.org/download/machine-ctm-mfg-workholding/mfg-workholding-vi.mp3" length="5802284" type="audio/mpeg"/>
+      <itunes:duration>02:25</itunes:duration>
+      <itunes:image href="https://archive.org/download/machine-ctm-mfg-workholding/mfg-workholding-cover.png"/>
+    </item>
   </channel>
 </rss>

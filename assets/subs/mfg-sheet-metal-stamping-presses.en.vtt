@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:07.180 --> 00:00:18.180
+Several drive arrangements are used on mechanical presses to transform the rotary motion of the drive motor through the crankshaft to the reciprocating motion of the slide.
+
+00:00:18.180 --> 00:00:28.070
+These arrangements include direct drive, single gear reduction, and double gear reduction presses.
+
+00:00:28.070 --> 00:00:37.070
+In non-geared or direct drive presses, the flywheel is mounted to the end of the crankshaft and driven by belts from the motor.
+
+00:00:37.070 --> 00:00:42.070
+Higher operating speeds are possible with this arrangement than with geared type drives.
+
+00:00:42.070 --> 00:00:52.420
+Other advantages of this simple design include fewer moving parts to wear out and less frictional loss of mechanical energy.
+
+00:00:52.420 --> 00:00:57.420
+Certain factors limit application of the direct drive, however.
+
+00:00:57.420 --> 00:01:03.420
+The full-rated force of the machine is only available very close to the bottom of the stroke,
+
+00:01:03.420 --> 00:01:10.420
+and the ability to deliver rated forces is substantially reduced if the press operates at less than full speed.
+
+00:01:10.420 --> 00:01:22.980
+In single-gear reduction presses, the flywheel is mounted on the back shaft and power is transmitted through a pinion to a main gear mounted on the crankshaft.
+
+00:01:22.980 --> 00:01:26.980
+A problem occurs with single-end drive presses, however.
+
+00:01:26.980 --> 00:01:40.980
+Angular misalignment, proportional to the torque transmitted through a crankshaft with two throws, causes the side of the ram nearest the driven end of the crankshaft to reach bottom dead center before the other side.
+
+00:01:40.980 --> 00:01:44.980
+This results in a ram tipping alignment error.
+
+00:01:44.980 --> 00:01:51.980
+Angular misalignment of the crankshaft is avoided when the crankshaft is driven equally on both ends.
+
+00:01:52.980 --> 00:01:57.980
+This provides more accurate alignment under load than with single-end drive systems.
+
+00:01:57.980 --> 00:02:10.980
+Additionally, this angular misalignment is not an issue on eccentric gear presses, in which an eccentric is fastened to the main gears, thereby eliminating the use of a crankshaft altogether.
+
+00:02:10.980 --> 00:02:16.980
+Double-gear reduction presses have two gear reductions from the flywheel to the crankshaft.
+
+00:02:16.980 --> 00:02:30.980
+These machines normally achieve a speed range from 8 to 20 strokes per minute, and are used for difficult applications such as heavy deep drawing, cold forging, and flanging of large parts.

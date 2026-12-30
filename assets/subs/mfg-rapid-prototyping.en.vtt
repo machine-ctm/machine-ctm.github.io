@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:05.940 --> 00:00:14.940
+Stereolithography, first of the rapid prototyping technologies, is a liquid-based process for making models.
+
+00:00:14.940 --> 00:00:23.940
+The models are built in layers within a reservoir of a liquid thermosetting epoxy-based photo-sensitive polymer
+
+00:00:23.940 --> 00:00:29.940
+by selective curing with the ultraviolet light from a focused low-power laser beam.
+
+00:00:29.940 --> 00:00:38.940
+The laser beam continuously traces and selectively hardens the thin layer of polymer according to the CAD file.
+
+00:00:38.940 --> 00:00:47.940
+Once tracing of the layer is complete, the platform that the model is built on moves down precisely one layer.
+
+00:00:47.940 --> 00:00:57.530
+Liquid resin is then dispensed over the model, and tracing of the next layer begins.
+
+00:00:58.530 --> 00:01:06.530
+Minimum layer or slice thickness ranges from 0.001 inch to 0.012 inch.
+
+00:01:06.530 --> 00:01:16.530
+Supporting ribs for overhangs and undercuts are built up along with the model and later removed by secondary operations.
+
+00:01:16.530 --> 00:01:23.530
+When the model is complete, the platform rises out of the polymer reservoir.
+
+00:01:23.530 --> 00:01:32.530
+Once the excess polymer drains away, the model is removed for post-processing, such as removal of supports,
+
+00:01:32.530 --> 00:01:37.530
+additional curing, and surface finishing.
+
+00:01:37.530 --> 00:01:47.530
+Stereolithography machines can produce models as large as 40 by 32 by 23 inches.
+
+00:01:47.530 --> 00:01:56.530
+Additionally, multiple smaller models or model components can be nested together for simultaneous building.
+
+00:01:56.530 --> 00:02:05.530
+Models made by stereolithography can be extremely precise, with thin and sharp features and smooth finishes.
+
+00:02:05.530 --> 00:02:12.530
+Substantial post-processing may be required, however, to separate the model from its supports.
+
+00:02:12.530 --> 00:02:16.530
+Additionally, polymer cost is high.

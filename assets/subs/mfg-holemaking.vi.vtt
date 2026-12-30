@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:06.930 --> 00:00:13.930
+Các thông số vận hành then chốt khi khoan gồm tốc độ cắt và lượng chạy dao hay tốc độ tiến mũi khoan.
+
+00:00:13.930 --> 00:00:18.930
+Điều kiện khoan sẽ quyết định việc lựa chọn các thông số này.
+
+00:00:18.930 --> 00:00:26.930
+Tốc độ cắt khi khoan được đo tại mép ngoài mũi khoan và tính bằng quãng đường bề mặt mỗi phút.
+
+00:00:26.930 --> 00:00:32.930
+Tốc độ này đạt cực đại tại chu vi ngoài mũi khoan và giảm về không tại trục tâm.
+
+00:00:32.930 --> 00:00:40.300
+Theo quy tắc chung, vật liệu gia công càng cứng thì tốc độ cắt sử dụng càng chậm.
+
+00:00:40.300 --> 00:00:49.300
+Lượng chạy dao hay tốc độ tiến là quãng đường trên một đơn vị thời gian, tính bằng inch hoặc milimét trên mỗi vòng quay,
+
+00:00:49.300 --> 00:00:52.300
+hoặc tính bằng inch hay milimét trên phút.
+
+00:00:52.300 --> 00:01:01.300
+Thông thường phải giảm lượng chạy dao, đôi khi tới năm mươi phần trăm, khi khoan vào bề mặt cong hoặc nghiêng,
+
+00:01:01.300 --> 00:01:08.970
+khoan cắt ngang một lỗ có sẵn hoặc khi khoan rộng một lỗ đã khoan mồi.
+
+00:01:08.970 --> 00:01:15.970
+Lượng chạy dao quá lớn có thể làm mẻ hoặc gãy lưỡi cắt chính cũng như nứt tách phần lõi mũi khoan.

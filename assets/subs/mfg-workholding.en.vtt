@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:06.700 --> 00:00:11.740
+For optimum accuracy and productivity, the workholding should allow as many
+
+00:00:11.740 --> 00:00:20.270
+operations as possible to be done in a single clamping. Reclamping or rechucking
+
+00:00:20.270 --> 00:00:26.590
+has two negative impacts. First, when the workpiece is moved, the location of
+
+00:00:26.590 --> 00:00:31.750
+the workpiece in relation to the machine tool is lost. That compromises the
+
+00:00:31.750 --> 00:00:37.710
+accuracy of the part. Secondly, the time required to set up a part for machining
+
+00:00:37.710 --> 00:00:44.350
+is non-value-added time, adding costs and waste to an operation with each unclamp-clamp
+
+00:00:44.350 --> 00:00:51.780
+cycle. Although a single clamping cycle is ideal, two or more clampings or
+
+00:00:51.780 --> 00:00:57.580
+chuckings may be required when datum surfaces must be machined first, or a
+
+00:00:57.580 --> 00:01:04.940
+through hole has steps on both sides, or a part has blind holes on opposite sides.
+
+00:01:05.140 --> 00:01:11.880
+Accuracy can also be affected by part deflection, depending on the part
+
+00:01:11.880 --> 00:01:17.200
+geometry and cutting operations. So the workholding must grip the workpiece
+
+00:01:17.200 --> 00:01:21.080
+strongly enough to prevent parts deflecting from the cutting forces of
+
+00:01:21.080 --> 00:01:26.920
+machining. Accordingly, the workholding can influence what speeds and feeds are
+
+00:01:26.920 --> 00:01:33.080
+possible in a machining process. The choice of workholding also influences
+
+00:01:33.080 --> 00:01:38.880
+what cutting tool path can be programmed into a CNC machine tool, and highly
+
+00:01:38.880 --> 00:01:43.800
+clustered part setups may limit the size and shape of the cutting tools that can
+
+00:01:43.800 --> 00:01:50.920
+be used. When multiple parts are mounted and machined in a single setup, time and
+
+00:01:50.920 --> 00:01:56.320
+cost savings can be significant. The average time per part for loading and
+
+00:01:56.320 --> 00:02:02.280
+unloading may be reduced, and since each cutting tool machines multiple parts
+
+00:02:02.280 --> 00:02:07.880
+before being changed, the average time for each cutting tool change is reduced
+
+00:02:07.880 --> 00:02:13.880
+in the piece cost. Multi-part setups allow these savings up to the point at
+
+00:02:13.880 --> 00:02:19.280
+which they are offset by increased fixture costs.
